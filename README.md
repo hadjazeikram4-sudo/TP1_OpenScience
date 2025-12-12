@@ -1,1 +1,1 @@
-# TP1_OpenScience
+# tp1_openscience
